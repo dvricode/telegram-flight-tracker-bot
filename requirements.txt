@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue]>=21.0
+serpapi>=0.1.5
+groq>=0.4.0
+python-dotenv>=1.0.0
+flask>=3.0.0
+matplotlib>=3.8.0
+pandas>=2.0.0

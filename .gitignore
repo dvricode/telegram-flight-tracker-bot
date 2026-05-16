@@ -1,0 +1,40 @@
+# Credenciales y Secretos
+.env
+secret_key*
+
+# Python y Entornos Virtuales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Base de datos
+*.db
+*.sqlite3
+*.sqlite
+vuelos.db
+
+# IDE / Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*.code-workspace
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y Archivos Temporales
+*.log
+*.csv
+*.png
+temp/
+tmp/
+*.bak
